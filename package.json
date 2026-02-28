@@ -1,0 +1,34 @@
+{
+  "name": "nofx-deploy-helper",
+  "version": "1.0.0",
+  "description": "Helper tool for NOFX AI Trading OS deployment. Check deployment requirements, generate config templates, and connect to automated deployment service.",
+  "main": "index.js",
+  "bin": {
+    "nofx-deploy": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "nofx",
+    "trading",
+    "bot",
+    "crypto",
+    "ai",
+    "deployment",
+    "docker",
+    "automated",
+    "trading-bot",
+    "ai-trading"
+  ],
+  "author": "Service Cat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pjl914335852-ux/nofx-deploy-helper"
+  },
+  "homepage": "https://github.com/pjl914335852-ux/ai-deployment-service",
+  "bugs": {
+    "url": "https://t.me/anluyy_bot"
+  }
+}
